@@ -1,25 +1,38 @@
 # Jack Bailey
 
-Building AI products where the model choice is made for you — and measured, not guessed.
+I build AI products. Mostly around one question: which model should
+actually answer this, and how do you know?
 
 ## What I'm building
 
-- **[Discera](https://discera.chat)** — an AI assistant that routes each message to the model best suited for it, so you never have to pick which AI to use. Coding question, math problem, research task, writing — one chat, the right model behind it.
-- **[Noesira](https://noesira.org)** — AI model research and measurement. Independent evaluation of how models actually perform, published as research.
+- **[Discera](https://discera.chat)** is an AI assistant that picks the
+  model for you. You just send a message like you would in any chat app.
+  Coding, math, research, writing, it routes each one to whatever model
+  handles it best.
+- **[Noesira](https://noesira.org)** is where I publish model research.
+  I run models through my own tests and write up how they actually did.
 
-## Focus areas
+## What I work on
 
-- **Model routing** — classifying prompts and dispatching them to the right model, balancing quality, cost, and latency
-- **Evals** — deterministic, reproducible ways to measure model quality instead of vibes
-- **Agents** — tool-using AI teammates that do real multi-step work
+Model routing, mostly. Classifying prompts, sending them to the right
+model, and keeping cost and latency in check while doing it.
+
+Also evals. Deterministic ones where possible, because a score you can't
+reproduce isn't worth much. And agents that use tools and do multi-step
+work instead of just chatting.
 
 ## Open source
 
-- [model-router-kit](https://github.com/jbailey5511/model-router-kit) — zero-dependency Python prompt router: classify a prompt, pick a model from a configurable registry with cost/latency tradeoffs
-- [model-eval-harness](https://github.com/jbailey5511/model-eval-harness) — run one prompt set across any OpenAI-compatible endpoints (OpenAI, xAI Grok, OpenRouter, DeepInfra) with deterministic graders and score reports
-- [grok-agent-starter](https://github.com/jbailey5511/grok-agent-starter) — a clean Python starter for building a tool-using agent on the xAI Grok API
+- [model-router-kit](https://github.com/jbailey5511/model-router-kit):
+  small Python prompt router, no dependencies. Classifies a prompt and
+  picks a model from a registry you define.
+- [model-eval-harness](https://github.com/jbailey5511/model-eval-harness):
+  runs the same prompts against OpenAI-compatible endpoints (OpenAI, Grok,
+  OpenRouter, DeepInfra) and grades the answers with deterministic checks.
+- [grok-agent-starter](https://github.com/jbailey5511/grok-agent-starter):
+  a starter for building a tool-using agent on the xAI Grok API.
 
 ## Elsewhere
 
-- Discera: [discera.chat](https://discera.chat) · X [@discerachat](https://x.com/discerachat)
-- Noesira: [noesira.org](https://noesira.org) · X [@Noesiraorg](https://x.com/Noesiraorg)
+Discera: [discera.chat](https://discera.chat), X [@discerachat](https://x.com/discerachat)
+Noesira: [noesira.org](https://noesira.org), X [@Noesiraorg](https://x.com/Noesiraorg)
