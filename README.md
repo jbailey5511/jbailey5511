@@ -8,9 +8,11 @@ actually answer this, and how do you know?
 - **[Discera](https://discera.chat)** is an AI assistant that picks the
   model for you. You just send a message like you would in any chat app.
   Coding, math, research, writing, it routes each one to whatever model
-  handles it best.
+  handles it best. Launching February 1, 2027.
 - **[Noesira](https://noesira.org)** is where I publish model research.
   I run models through my own tests and write up how they actually did.
+  181 models tested so far, plus a harder frontier test for the ones
+  that max out the regular battery.
 
 ## What I work on
 
